@@ -1,0 +1,66 @@
+{
+  "title": "Topics (EN)",
+  "topics": [
+    {
+      "id": "importance-software-dev",
+      "name": "Why Studying Software Development Matters",
+      "sections": [
+        {
+          "kind": "intro",
+          "title": "Introduction",
+          "text": "Software development has become one of the fundamental pillars of modern society. We live in a digital era where almost every human activity—communication, commerce, education, healthcare, and security—depends on computer systems. Studying software development is not only about learning to code, but also about understanding how solutions are designed, built, maintained, and evolved to impact millions of lives."
+        },
+        {
+          "kind": "body",
+          "title": "Software development as the engine of digital transformation",
+          "text": "Digital transformation is not a passing trend; it is an ongoing process that reshapes how organizations and societies operate. Software is the engine that enables automation, large-scale data analysis, better decision-making, and new business models. Learning software development helps you actively participate in these changes instead of being only a passive technology user."
+        },
+        {
+          "kind": "body",
+          "title": "Logical thinking and problem-solving",
+          "text": "One of the greatest benefits of studying software development is strengthening logical and analytical thinking. Programming requires breaking complex problems into smaller parts, identifying patterns, defining clear rules, and building solutions step by step. These skills go beyond technology and improve analysis and decision-making in any professional field and daily life."
+        },
+        {
+          "kind": "body",
+          "title": "Creativity applied to technology",
+          "text": "Although many people associate programming only with logic and math, software development is also a creative practice. Designing an application, a website, or a system requires imagining solutions, thinking about user experience, and creating something that did not exist before. This field lets you combine creativity and technology to turn ideas into useful digital products."
+        },
+        {
+          "kind": "body",
+          "title": "High demand and professional growth",
+          "text": "The global job market shows a strong and growing demand for software developers. Organizations in every sector need professionals who can build and maintain reliable, secure, and scalable systems. Studying software development opens many career opportunities locally and internationally, including remote work, freelance projects, and entrepreneurship."
+        },
+        {
+          "kind": "body",
+          "title": "Adaptability and continuous learning",
+          "text": "Technology evolves quickly, and software development teaches you to live with change. You learn how to research, update your knowledge, and adapt to new tools, languages, and methods. This continuous-learning mindset is one of the most valuable professional skills today."
+        },
+        {
+          "kind": "body",
+          "title": "The social impact of software",
+          "text": "Software not only creates economic value; it also has a deep social impact. Educational, healthcare, inclusion, security, and sustainability solutions are built by software professionals. Studying this discipline allows you to contribute to real solutions that improve quality of life and drive positive change."
+        },
+        {
+          "kind": "body",
+          "title": "Advantages of learning software development",
+          "text": "A key advantage is versatility: your skills can be applied across many industries. It also provides technological independence, enabling you to build your own solutions without relying entirely on others. And it strengthens collaboration, since most software projects are developed by multidisciplinary teams, improving communication and teamwork."
+        },
+        {
+          "kind": "body",
+          "title": "Advice for people starting in software development",
+          "text": "Getting started requires discipline, consistency, and patience. Begin with solid programming logic, practice regularly, and do not fear mistakes—they are part of learning. Build your own projects, read other developers’ code, and stay updated with industry trends. Curiosity and perseverance are essential to grow successfully."
+        },
+        {
+          "kind": "body",
+          "title": "Software development as a life project",
+          "text": "Beyond a career, software development can become a life project built on knowledge, innovation, and continuous improvement. People in this field can leave a digital footprint by creating solutions that endure and add value to society."
+        },
+        {
+          "kind": "outro",
+          "title": "Conclusion",
+          "text": "Studying software development is an investment in both the present and the future. It provides highly valued technical skills and shapes professionals who are critical, creative, and adaptable. In an increasingly digital world, software knowledge becomes essential to understand reality, transform it, and lead change."
+        }
+      ]
+    }
+  ]
+}

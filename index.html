@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Voz Informática PRO (ES/EN)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="wrap">
+
+    <header class="top">
+      <div>
+        <h1>Voz Informática PRO</h1>
+        <p class="muted">
+          Narrador educativo que lee contenido desde archivos del proyecto en español e inglés.
+        </p>
+      </div>
+      <div class="pill" id="status" aria-live="polite">Listo</div>
+    </header>
+
+    <section class="grid">
+
+      <!-- PANEL CONTENIDO -->
+      <div class="card">
+        <h2>Contenido</h2>
+
+        <label for="lang">Idioma</label>
+        <select id="lang" aria-label="Seleccionar idioma">
+          <option value="es">Español</option>
+          <option value="en">English</option>
+        </select>
+
+        <label for="topic">Tema</label>
+        <select id="topic" aria-label="Seleccionar tema"></select>
+
+        <label for="mode">Modo de lectura</label>
+        <select id="mode" aria-label="Seleccionar modo de lectura">
+          <option value="all">Modo clase (leer todo el tema)</option>
+          <option value="one">Leer solo una sección</option>
+        </select>
+
+        <label for="section">Sección</label>
+        <select id="section" aria-label="Seleccionar sección"></select>
+
+        <label for="text">Texto</label>
+        <textarea
+          id="text"
+          rows="10"
+          aria-label="Texto que será narrado por la voz"
+          placeholder="Aquí se mostrará el contenido del tema seleccionado">
+        </textarea>
+      </div>
+
+      <!-- PANEL VOZ -->
+      <div class="card">
+        <h2>Configuración de voz</h2>
+
+        <label for="voice">Voz</label>
+        <select id="voice" aria-label="Seleccionar voz del sistema"></select>
+
+        <div class="row3">
+          <div>
+            <label for="rate">
+              Velocidad: <span id="rVal">1.0</span>
+            </label>
+            <input
+              id="rate"
+              type="range"
+              min="0.7"
+              max="1.2"
+              step="0.1"
+              value="1.0"
+              aria-label="Velocidad de la voz"
+            />
+          </div>
+
+          <div>
+            <label for="pitch">
+              Tono: <span id="pVal">1.0</span>
+            </label>
+            <input
+              id="pitch"
+              type="range"
+              min="0.8"
+              max="1.2"
+              step="0.1"
+              value="1.0"
+              aria-label="Tono de la voz"
+            />
+          </div>
+
+          <div>
+            <label for="vol">
+              Volumen: <span id="vVal">1.0</span>
+            </label>
+            <input
+              id="vol"
+              type="range"
+              min="0"
+              max="1"
+              step="0.1"
+              value="1.0"
+              aria-label="Volumen de la voz"
+            />
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="play" aria-label="Iniciar narración">Iniciar</button>
+          <button id="pause" class="ghost" aria-label="Pausar narración">Pausar</button>
+          <button id="resume" class="ghost" aria-label="Reanudar narración">Reanudar</button>
+          <button id="stop" class="danger" aria-label="Detener narración">Detener</button>
+        </div>
+
+        <p class="muted small">
+          Recomendado abrir con Live Server para cargar correctamente los archivos de datos.
+        </p>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
